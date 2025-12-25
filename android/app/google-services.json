@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "157689084764",
+    "project_id": "flutter-exam-9da65",
+    "storage_bucket": "flutter-exam-9da65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157689084764:android:f71901088b49fc84395f99",
+        "android_client_info": {
+          "package_name": "com.example.shopapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH0VjaPQQKQ9TEeaZJ4Q1kGNylHTkpqPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157689084764:android:5fa6c62c120cd54a395f99",
+        "android_client_info": {
+          "package_name": "com.example.shoply"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH0VjaPQQKQ9TEeaZJ4Q1kGNylHTkpqPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
